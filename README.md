@@ -27,3 +27,7 @@ preprocessing/dataset_preprocessing/         X_processed.csv and y_processed.csv
 pip install -r requirements.txt
 python "preprocessing/automate_Khoirul Anam.py"
 ```
+
+## License
+
+Code is released under the [MIT License](LICENSE). The Crop Recommendation dataset in `dataset_raw/` is third-party data and keeps its original terms.
